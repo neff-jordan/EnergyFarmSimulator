@@ -1,0 +1,8 @@
+fsspec
+pandas
+xarray
+netcdf4
+requests
+aiohttp
+zarr
+
